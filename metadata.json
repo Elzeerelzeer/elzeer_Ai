@@ -1,0 +1,6 @@
+{
+  "name": "لعبة الجمع ثلاثية الأبعاد",
+  "description": "لعبة تعليمية مبسطة لتعليم الأطفال جمع رقمين باستخدام أرقام ومجسمات ثلاثية الأبعاد تفاعلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
